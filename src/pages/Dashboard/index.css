@@ -1,0 +1,267 @@
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #eaf2f9;
+  padding-top: 0px;
+  padding-left: 45px;
+  padding-right: 45px;
+}
+
+.dashboard-heading {
+  font-size: 36px;
+  font-weight: bold;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.dashboard-description {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.overview-section,
+.service-summary-card,
+.table-card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  margin-top: 20px;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.overview-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.metric-card {
+  background-color: #FBFAFF;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #E3E9FF;   
+}
+
+.metric-card h3 {
+  color: #b7bdc5;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.metric-card p {
+  color: #2563eb;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.summary-item {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.summary-item span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.summary-item p {
+  margin-top: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.referral-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;          
+  max-width: 100%;      
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  margin-top: 20px;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+  box-sizing: border-box;
+}
+
+.ref-box {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 50px;
+}
+.referral-card {
+  width: 100%;
+  max-width: 640px;     
+  margin: 20px auto 24px; 
+}
+
+.copy-box {
+  width: 100%;
+}
+
+.copy-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.copy-input-container {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.copy-input-container input {
+  flex: 1;
+  height: 44px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  width: 100%;
+}
+
+.copy-input-container button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 0 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.copy-input-container button:hover {
+  background: #1d4ed8;
+}
+
+
+.table-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+.search-input {
+  width: 300px;
+  height: 42px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+
+.sort-select {
+  height: 42px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+
+.referral-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.referral-table th {
+  background: #eff6ff;
+  color: #0f172a;
+  text-align: left;
+  padding: 14px;
+}
+
+.referral-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.referral-table tr:hover {
+  background: #f8fafc;
+  cursor: pointer;
+}
+
+
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pagination button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+}
+
+
+@media screen and (max-width: 768px) {
+  .dashboard-container {
+    padding: 15px;
+  }
+
+  .dashboard-heading {
+    font-size: 28px;
+  }
+
+  .overview-cards,
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .table-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .copy-input-container {
+    flex-direction: column;
+  }
+
+  .pagination {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .ref-box {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .referral-table {
+    display: block;
+    overflow-x: auto;
+  }
+}

@@ -1,0 +1,112 @@
+.referral-page {
+  min-height: 100vh;
+  background: #f7f7ff;
+}
+
+.referral-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 34px 28px 60px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #7b7fe3;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+}x
+
+.page-header h1 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.page-header p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #8a93a8;
+}
+
+.referral-card {
+  width: 100%;
+  max-width: 640px;
+  margin-top: 36px;
+  background: #ffffff;
+  border: 1px solid #edf0f6;
+  border-radius: 18px;
+  margin-left: 0px;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+  padding: 34px 36px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.card-top h2 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.service-badge {
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: #eef0ff;
+  color: #7b7fe3;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.detail-item {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #f1f3f8;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #8d95a7;
+}
+
+.detail-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+@media screen and (max-width: 768px) {
+  .page-header h1 {
+    font-size: 30px;
+  }
+
+  .referral-card {
+    padding: 24px;
+  }
+
+  .card-top h2 {
+    font-size: 26px;
+  }
+
+  .detail-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
